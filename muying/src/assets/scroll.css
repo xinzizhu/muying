@@ -1,0 +1,19 @@
+*::-webkit-scrollbar {
+    width: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+    background: #ccc; /*滑块颜色*/
+    border-radius: 5px; /* 滑块圆角*/
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: #f40; /* 鼠标移入滑块变红*/
+}
+/* 兼容Firefox、IE*/
+* {
+    scrollbar-width: 10px;
+    scrollbar-base-color: green;
+    scrollbar-track-color: red;
+    scrollbar-arrow-color: blue;
+}
